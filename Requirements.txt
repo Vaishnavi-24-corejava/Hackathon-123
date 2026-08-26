@@ -1,0 +1,6 @@
+streamlit
+Pillow
+moviepy
+PyPDF2
+python-docx
+reportlab
